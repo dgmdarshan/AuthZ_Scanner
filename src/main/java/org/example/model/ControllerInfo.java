@@ -1,4 +1,12 @@
 package org.example.model;
 
-public class ControllerInfo {
+import java.nio.file.Path;
+
+public record ControllerInfo(
+        String className,
+        String pacakgeName,
+        String controllerType,
+        String basePath,
+        Path sourceFile
+) {
 }
