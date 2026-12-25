@@ -1,5 +1,10 @@
 package org.example.ui;
 
+import org.example.model.AuthorizationResult;
+import org.example.model.ControllerInfo;
+import org.example.model.EndpointInfo;
+import org.example.model.Vulnerability;
+
 import java.util.List;
 
 public record ScanResult(
