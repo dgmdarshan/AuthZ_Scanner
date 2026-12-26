@@ -1,7 +1,10 @@
 package org.example.ui;
 
+import org.example.model.ScanReport;
+
 import javax.swing.*;
 import java.awt.*;
+import java.io.File;
 
 public class AuthZScanner extends JFrame {
     private final JTextField filePathField;
