@@ -1,5 +1,6 @@
 package org.example.ui;
 
+import org.example.analyzer.SecurityConfigAnalyzer;
 import org.example.model.AuthorizationResult;
 import org.example.model.ControllerInfo;
 import org.example.model.EndpointInfo;
@@ -14,7 +15,7 @@ public record ScanResult(
         List<ControllerInfo> controllers,
         List<EndpointInfo>  endpoints,
         List<AuthorizationResult> authorizationResults,
-        SecurityConfigurationAnalyzer.SecurityConfigResult securityConfig,
+          SecurityConfigAnalyzer.SecurityConfigResult securityConfig,
         List<Vulnerability> vulnerabilities
 ) {
 }
