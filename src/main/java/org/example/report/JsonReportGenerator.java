@@ -71,7 +71,7 @@ public final class JsonReportGenerator implements ReportGenerator{
         Path temporaryFile =
                 Files.createTempFile(
                         parent,
-                        "authzguard-report-",
+                        "authzscanner-report-",
                         ".tmp"
                 );
 
